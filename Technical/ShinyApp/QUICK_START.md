@@ -19,7 +19,7 @@ Get the Shaikh-Tonak Shiny app running in 5 minutes.
 Navigate to the ShinyApp directory:
 
 ```r
-setwd("<local-path>")
+setwd("")
 ```
 
 ### Step 2: Run Setup Scripts
@@ -244,12 +244,12 @@ runApp()
 
 You're not in the correct directory. Navigate:
 ```r
-setwd("<local-path>")
+setwd("")
 ```
 
 Verify location:
 ```r
-getwd()  # Should show: "<local-path>"
+getwd()  # Should show: ""
 ```
 
 ### "Error: data/profit_rates_1948_1989.csv not found"

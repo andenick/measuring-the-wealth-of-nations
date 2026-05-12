@@ -3,8 +3,8 @@
 ## Migration from Shaikh Tonak Project
 
 - **Date**: 2026-03-21
-- **Source project**: <local-path> Tonak/
-- **Target project**: <local-path>
+- **Source project**: ../Shaikh Tonak/
+- **Target project**: ./
 - **Method**: File copy (originals preserved in source project)
 
 ---
