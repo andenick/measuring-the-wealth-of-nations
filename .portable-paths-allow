@@ -1,0 +1,316 @@
+# Recorded exemptions (Portable Paths Standard). Each entry covers lines that name only public terms of this repository.
+
+[[allow]]
+path = "ANSWERS.md"
+pattern = '(?i)[h]eterodata|[s]haikh|\b[D]IV-\d+'
+reason = "Lines here name only: the public data site of this dataset; the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "CHANGELOG.md"
+pattern = '(?i)[r]mwnd|[s]haikh|\b[D]IV-\d+|[X]S1305'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels; the repository's own published series code. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "CITATION.cff"
+pattern = '(?i)[N]icholas|[A]nderson|[n]ickanderson\.us|[s]haikh'
+reason = "Lines here name only: the author's name, allowed by the author identity policy; the author's personal site, allowed by the author identity policy; the scholar whose published work this package replicates. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "DIVERGENCE_REGISTER.json"
+pattern = '(?i)[r]mwnd|[s]haikh|[N]ew School|\b[D]IV-\d+'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates; a public bibliographic mention (dissertation reference or library login note); the repository's own divergence-register identifiers, public documentation labels. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Dockerfile"
+pattern = '(?i)[r]mwnd|[s]haikh'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "GITHUB_RELEASE_GUIDE.md"
+pattern = '(?i)[r]mwnd|[s]haikh|\b[D]IV-\d+'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "LICENSE"
+pattern = '(?i)[N]ick [A]nderson|[s]haikh'
+reason = "Lines here name only: the author's name, allowed by the author identity policy; the scholar whose published work this package replicates. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "MIGRATION/*"
+pattern = '(?i)[r]mwnd|[s]haikh|[X]S1305'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates; the repository's own published series code. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "Makefile"
+pattern = '(?i)[r]mwnd'
+reason = "Lines here name only: the repository's own project abbreviation. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "PIPELINE_STATE.json"
+pattern = '(?i)\b[D]IV-\d+'
+reason = "Lines here name only: the repository's own divergence-register identifiers, public documentation labels. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "README.md"
+pattern = '(?i)[s]haikh|\b[D]IV-\d+'
+reason = "Lines here name only: the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "VERIFY_SIGNATURE.md"
+pattern = '(?i)[r]mwnd'
+reason = "Lines here name only: the repository's own project abbreviation. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "build.py"
+pattern = '(?i)[r]mwnd'
+reason = "Lines here name only: the repository's own project abbreviation. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "code/E08_exploration/*"
+pattern = '(?i)[r]mwnd'
+reason = "Lines here name only: the repository's own project abbreviation. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "code/L00_setup/*"
+pattern = '(?i)[r]mwnd|[s]haikh'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "code/L01_loaders/*"
+pattern = '(?i)[s]haikh|\b[D]IV-\d+'
+reason = "Lines here name only: the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "code/M04_manual/*"
+pattern = '(?i)[r]mwnd|[s]haikh|\b[D]IV-\d+'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "code/O06_output/*"
+pattern = '(?i)[s]haikh|\b[D]IV-\d+|[X]S1305'
+reason = "Lines here name only: the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels; the repository's own published series code. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "code/P02_processors/*"
+pattern = '(?i)[r]mwnd|[s]haikh|\b[D]IV-\d+|[X]S1305'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels; the repository's own published series code. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "code/V03_validators/*"
+pattern = '(?i)[s]haikh|\b[D]IV-\d+|[X]S1305'
+reason = "Lines here name only: the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels; the repository's own published series code. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "code/utils/*"
+pattern = '(?i)[r]mwnd|[s]haikh|\b[D]IV-\d+'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "data/*"
+pattern = '(?i)[s]haikh|\b[D]IV-\d+|[X]S1305'
+reason = "Lines here name only: the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels; the repository's own published series code. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "data/bands/*"
+pattern = '(?i)\b[D]IV-\d+'
+reason = "Lines here name only: the repository's own divergence-register identifiers, public documentation labels. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "data/concordances/*"
+pattern = '(?i)[r]mwnd|[s]haikh'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/decisions/*"
+pattern = '(?i)[r]mwnd'
+reason = "Lines here name only: the repository's own project abbreviation. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/methodology/*"
+pattern = '(?i)[s]haikh'
+reason = "Lines here name only: the scholar whose published work this package replicates. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/precommit/*"
+pattern = '(?i)[r]mwnd'
+reason = "Lines here name only: the repository's own project abbreviation. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/series/*"
+pattern = '(?i)[R]obert Cherry|[r]mwnd|[s]haikh|[N]ew School|\b[D]IV-\d+|[X]S1305'
+reason = "Lines here name only: a cited co-editor in a bibliographic reference, an unrelated person; the repository's own project abbreviation; the scholar whose published work this package replicates; a public bibliographic mention (dissertation reference or library login note); the repository's own divergence-register identifiers, public documentation labels; the repository's own published series code. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/variants/*"
+pattern = '(?i)[r]mwnd|[s]haikh|\b[D]IV-\d+'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "notebooks/*"
+pattern = '(?i)[r]mwnd|[s]haikh|\b[D]IV-\d+'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "pyproject.toml"
+pattern = '(?i)[s]haikh|[r]mwnd'
+reason = "Lines here name only: the scholar whose published work this package replicates; the repository's own project abbreviation. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "requirements.txt"
+pattern = '(?i)[r]mwnd|[s]haikh'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "series_registry.json"
+pattern = '(?i)[A]nderson|[N]ick [A]nderson|[r]mwnd|[s]haikh|\b[D]IV-\d+|[X]S1305'
+reason = "Lines here name only: the author's name, allowed by the author identity policy; the repository's own project abbreviation; the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels; the repository's own published series code. Every flagged line in this file has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "tests/*"
+pattern = '(?i)[r]mwnd|[s]haikh|\b[D]IV-\d+'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "tests/golden_chopped/*"
+pattern = '(?i)[r]mwnd|[s]haikh|\b[D]IV-\d+|[X]S1305'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels; the repository's own published series code. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "viz/*"
+pattern = '(?i)[r]mwnd|[s]haikh'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "viz/config/*"
+pattern = '(?i)[r]mwnd|[s]haikh|[X]S1305'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates; the repository's own published series code. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "viz/dash/*"
+pattern = '(?i)[r]mwnd|[s]haikh'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "viz/dash/assets/*"
+pattern = '(?i)[r]mwnd'
+reason = "Lines here name only: the repository's own project abbreviation. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "viz/data/*"
+pattern = '(?i)[r]mwnd'
+reason = "Lines here name only: the repository's own project abbreviation. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "viz/data/catalogs/*"
+pattern = '(?i)[s]haikh|\b[D]IV-\d+|[X]S1305'
+reason = "Lines here name only: the scholar whose published work this package replicates; the repository's own divergence-register identifiers, public documentation labels; the repository's own published series code. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "viz/exports/*"
+pattern = '(?i)[r]mwnd|[s]haikh'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "viz/shiny/R/*"
+pattern = '(?i)[r]mwnd|[s]haikh'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "viz/shiny/*"
+pattern = '(?i)[r]mwnd|[s]haikh'
+reason = "Lines here name only: the repository's own project abbreviation; the scholar whose published work this package replicates. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "viz/shiny/www/*"
+pattern = '(?i)[r]mwnd'
+reason = "Lines here name only: the repository's own project abbreviation. Every flagged line in this folder has one of these public reasons."
+owner = "repository-maintainer"
+review_by = 2027-06-30

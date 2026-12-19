@@ -1,15 +1,35 @@
 """Central path resolution for the replication pipeline."""
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 
+
+def _setting(name: str) -> str:
+    """Return a setting: environment variable first, then ``.env`` in the repository root, else ''."""
+    value = os.environ.get(name, "").strip()
+    if value:
+        return value
+    dotenv = ROOT / ".env"
+    if dotenv.is_file():
+        for line in dotenv.read_text(encoding="utf-8").splitlines():
+            key, sep, val = line.strip().partition("=")
+            if sep and key.strip() == name:
+                return val.strip().strip("'\"")
+    return ""
+
+
+# DATA_ROOT: folder holding the data tiers. Defaults to ``data/`` inside the repository;
+# a relative value is read from the repository root.
+DATA_ROOT = (ROOT / (_setting("DATA_ROOT") or "data")).resolve()
+
 # Data tiers
-DATA_SOURCE       = ROOT / "data" / "source"
-DATA_RAW          = ROOT / "data" / "raw"
-DATA_INTERMEDIATE = ROOT / "data" / "intermediate"
-DATA_FINAL        = ROOT / "data" / "final"
+DATA_SOURCE       = DATA_ROOT / "source"
+DATA_RAW          = DATA_ROOT / "raw"
+DATA_INTERMEDIATE = DATA_ROOT / "intermediate"
+DATA_FINAL        = DATA_ROOT / "final"
 
 # Source data subdirs
 BOOK_TABLES       = DATA_SOURCE / "book_tables"

@@ -74,6 +74,21 @@ Validate -> Manual -> Analysis -> Output -> Extend).
 See `INSTALL.md` for environment setup details and (optional) API key
 configuration for fresh data fetches.
 
+## Setup
+
+Everything below runs from the folder you cloned.
+
+1. Install the dependencies: `pip install -r requirements.txt`
+2. Create your settings file: copy `.env.example` to `.env`. Every variable is optional;
+   `DATA_ROOT` moves the data folder (default `data/` inside the repository), and `BEA_API_KEY` /
+   `BLS_API_KEY` are needed only for fresh API fetches.
+3. Check the setup: `python scripts/check_setup.py` prints `OK` or `MISSING <name>: <how to fix>`
+   for each item and exits 1 if a required one is missing.
+4. First run: `python build.py status`, then `python tests/ci_smoke.py`.
+
+Code resolves data locations in one module, `code/utils/paths.py`: environment variable, then `.env`,
+then a default inside the repository.
+
 ## Repository Layout
 
 ```
